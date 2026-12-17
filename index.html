@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر محمد فارس للجوالات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <h1>📱 متجر محمد فارس</h1>
+      <a href="#cart" class="cart-link">🛒 السلة <span id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>أهلاً بك في متجر الجوالات</h2>
+      <p>اكتشف أحدث الهواتف واختر الجوال المناسب لك.</p>
+    </section>
+
+    <section class="products-section">
+      <h2>الهواتف المتوفرة</h2>
+      <div id="products" class="products-grid"></div>
+    </section>
+
+    <section id="cart" class="cart-section">
+      <h2>🛒 سلة المشتريات</h2>
+      <div id="cart-items"><p class="empty">السلة فارغة حالياً.</p></div>
+      <div class="cart-total">المجموع: <strong id="cart-total">0</strong> دولار</div>
+      <button id="checkout-button" class="checkout-button">إتمام الطلب</button>
+      <p id="checkout-message" class="message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 متجر محمد فارس - مشروع تدريبي للمبتدئين</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
